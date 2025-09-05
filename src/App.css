@@ -1,38 +1,106 @@
-.App {
-  text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+body { /* Note: 'body' styles might be better placed in a global CSS file like index.css */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+
+    font-family: "Saira", sans-serif;
+    font-optical-sizing: auto;
+    /* font-weight: <weight>; */
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.container {
+    /* width: 80%; */
+    margin: auto;
+    overflow: hidden;
+    /* padding: 20px; */
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 210mm;
+    height: 297mm; /* Use min-height to allow for multiple pages if needed */
+    box-sizing: border-box; /* This ensures padding and border are included in the total dimensions */
+
+}
+.topBar {
+    background: #2c4875;
+    padding: 15px 10px;
+    .name {
+        color: #fff;
+        margin-left: auto;
+        padding:10px;
+        width: fit-content;
+        h1 {
+            font-size: 25px;
+            font-weight: 600;
+            margin: 0;
+        }
+        p {
+            font-size: 13px;
+        }
+    }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.columns {
+  display: grid; /* Enables Grid layout */
+  grid-template-columns: 200px 1fr; /* Defines two columns: 100px fixed, and 1fr for the rest */
+    grid-template-rows: 1fr; /* This makes the row take up all available vertical space */
+  font-size: 12px;
+  height: 100%;
+  font-weight:300;
+  text-align: left;
+  .header {
+    color: black;
+    border-bottom: 1px solid black;
+    font-size: 15px;
+    margin-top:18px;
+    margin-bottom:9px;
+    text-align: left;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+  .leftCol {
+    background-color: #d9d1c3;
+    padding: 0 20px;
+
+    .line {
+        margin-top:5px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .icon {
+        display: flex;;
+        font-size: 20px;
+        font-weight:600;
+    }
+  }
+  .rightCol{
+    padding: 0 20px;
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.job-entry {
+    h3 {
+        display: inline;
+        text-transform: uppercase;
+        font-weight: 400;
+    }
+    .period-company { 
+        margin-left: 5px;
+        display: inline;
+        &::before {
+            content : "/ "
+        }
+    }
 }
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.list {
+    padding-inline-start: 20px;
+    margin-block-start: 5px;
+    margin-block-end: 5px;
 }
