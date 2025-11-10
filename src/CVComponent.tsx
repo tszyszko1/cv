@@ -78,7 +78,7 @@ const CVComponent = () => <div>
             <div className="header">EXPERIENCE</div>
             <div className="job-entry">
                 <h3>SENIOR FRONT END DEVELOPER</h3>
-                <p className="period-company">August 2021 - December 2025 / ProFinda </p>
+                <p className="period-company">August 2021 - December 2024 / ProFinda </p>
                 <ul className='list'>
                     <li>Developed a built on artificial intelligence web platform that intelligently organizes people
                         around work by matching skills to relevant projects and bids</li>
