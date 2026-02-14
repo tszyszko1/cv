@@ -50,15 +50,15 @@ body { /* Note: 'body' styles might be better placed in a global CSS file like i
   display: grid; /* Enables Grid layout */
   grid-template-columns: 200px 1fr; /* Defines two columns: 100px fixed, and 1fr for the rest */
     grid-template-rows: 1fr; /* This makes the row take up all available vertical space */
-  font-size: 12px;
+  font-size: 14px;
   height: 100%;
   font-weight:300;
   text-align: left;
   .header {
     color: black;
     border-bottom: 1px solid black;
-    font-size: 15px;
-    margin-top:18px;
+    font-size: 17px;
+    margin-top:25px;
     margin-bottom:9px;
     text-align: left;
     font-weight: 500;
@@ -86,6 +86,7 @@ body { /* Note: 'body' styles might be better placed in a global CSS file like i
 }
 
 .job-entry {
+    margin-top: 12px;;
     h3 {
         display: inline;
         text-transform: uppercase;
@@ -103,4 +104,13 @@ body { /* Note: 'body' styles might be better placed in a global CSS file like i
     padding-inline-start: 20px;
     margin-block-start: 5px;
     margin-block-end: 5px;
+}
+
+.clause {
+    position: fixed;
+    bottom: 0px;
+    font-size: 6px;
+    font-weight: 300;
+    opacity: 0.4;
+    width: calc(210mm - 240px);
 }
